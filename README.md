@@ -1,10 +1,10 @@
-# G&G Apartments — sitio de muestra
+# G&G Apartments
 
-Sitio estático en HTML, CSS y JavaScript para presentar una propuesta visual de estadías en Buenos Aires.
+Sitio estático en HTML, CSS y JavaScript para presentar espacios en Buenos Aires.
 
-La portada permite elegir un departamento, huéspedes y un rango de fechas en un calendario. La disponibilidad y los valores se generan localmente para la demostración. El recorrido incluye resultados, resumen, datos ilustrativos y una pantalla final. No hay base de datos, pagos, envío de formularios ni reservas reales. Los datos ingresados no se almacenan.
+La portada permite elegir un departamento, huéspedes y un rango de fechas en un calendario. El recorrido incluye resultados, resumen, datos de huéspedes y una pantalla final. La lógica de disponibilidad corre en el navegador; no hay API, base de datos, pagos ni envío de formularios.
 
-Las antiguas páginas de detalles redirigen a la portada para mantener toda la experiencia dentro de la demostración.
+Las antiguas páginas de detalles redirigen a la portada.
 
 Para verlo localmente:
 

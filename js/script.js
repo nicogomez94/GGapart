@@ -1,4 +1,4 @@
-// Static reservation walkthrough. All availability and values are illustrative.
+// Static calendar and reservation flow, with no external requests.
 const apartments = {
   centro: { name: 'Loft del Centro', image: 'assets/img/maipu.jpeg', area: 'Centro', guests: 4, nightly: 48000, seed: 1 },
   recoleta: { name: 'Estudio Recoleta', image: 'assets/img/riobamba.jpeg', area: 'Recoleta', guests: 2, nightly: 56000, seed: 2 },
@@ -140,14 +140,14 @@ function showResults(event) {
   results.hidden = false;
   results.innerHTML = '';
   const title = document.createElement('h3');
-  title.textContent = matches.length ? 'Espacios para tu búsqueda' : 'No hay opciones en esta simulación';
+  title.textContent = matches.length ? 'Espacios para tu búsqueda' : 'No hay opciones para estas fechas';
   const subtitle = document.createElement('p');
-  subtitle.textContent = `${formatDate(arrival)} al ${formatDate(departure)} · ${nights} ${nights === 1 ? 'noche' : 'noches'} · ${guests} ${guests === 1 ? 'huésped' : 'huéspedes'} · Datos ficticios`;
+  subtitle.textContent = `${formatDate(arrival)} al ${formatDate(departure)} · ${nights} ${nights === 1 ? 'noche' : 'noches'} · ${guests} ${guests === 1 ? 'huésped' : 'huéspedes'}`;
   results.append(title, subtitle);
   if (!matches.length) {
     const empty = document.createElement('div');
     empty.className = 'no-results';
-    empty.textContent = 'Probá otro departamento o cambiá las fechas para explorar más opciones de ejemplo.';
+    empty.textContent = 'Probá otro departamento o cambiá las fechas para encontrar más opciones.';
     results.append(empty);
   } else {
     const list = document.createElement('div');
@@ -155,12 +155,12 @@ function showResults(event) {
     matches.forEach(([key, apartment]) => {
       const card = document.createElement('article');
       card.className = 'result-card';
-      card.innerHTML = `<img src="${apartment.image}" alt="" loading="lazy"><div><h4>${apartment.name}</h4><p>${apartment.area} · Hasta ${apartment.guests} huéspedes · Disponibilidad ficticia</p></div><div class="result-end"><strong>${formatMoney(apartment.nightly * nights)}<small>Total ilustrativo</small></strong><button type="button" class="button button-dark" data-book="${key}">Continuar <i class="fa-solid fa-arrow-right" aria-hidden="true"></i></button></div>`;
+      card.innerHTML = `<img src="${apartment.image}" alt="" loading="lazy"><div><h4>${apartment.name}</h4><p>${apartment.area} · Hasta ${apartment.guests} huéspedes</p></div><div class="result-end"><strong>${formatMoney(apartment.nightly * nights)}<small>Total de la estadía</small></strong><button type="button" class="button button-dark" data-book="${key}">Continuar <i class="fa-solid fa-arrow-right" aria-hidden="true"></i></button></div>`;
       list.append(card);
     });
     results.append(list);
   }
-  setStatus(matches.length ? 'Estos resultados son de demostración y no representan disponibilidad real.' : 'No hay coincidencias para estos parámetros ficticios.');
+  setStatus(matches.length ? 'Elegí el espacio que más te guste para continuar.' : 'No hay coincidencias. Probá con otras fechas o menos huéspedes.');
   results.scrollIntoView({ behavior: 'smooth', block: 'start' });
 }
 
@@ -181,7 +181,7 @@ function openModal(key) {
     ['Llegada', formatDate(arrival)],
     ['Salida', formatDate(departure)],
     ['Huéspedes', guestsSelect.selectedOptions[0].textContent],
-    [`${nights} ${nights === 1 ? 'noche' : 'noches'} de ejemplo`, `${formatMoney(selectedApartment.nightly)} por noche`]
+    [`${nights} ${nights === 1 ? 'noche' : 'noches'}`, `${formatMoney(selectedApartment.nightly)} por noche`]
   ];
   const summary = $('#booking-summary');
   summary.replaceChildren();
@@ -199,7 +199,7 @@ function openModal(key) {
   total.className = 'summary-row total';
   const left = document.createElement('span');
   const right = document.createElement('strong');
-  left.textContent = 'Total ilustrativo';
+  left.textContent = 'Total de la estadía';
   right.textContent = formatMoney(selectedApartment.nightly * nights);
   total.append(left, right);
   summary.append(total);
@@ -234,7 +234,7 @@ apartmentSelect.addEventListener('change', () => {
   results.hidden = true;
   updateDateLabels();
   renderCalendar();
-  setStatus('Seleccioná nuevas fechas para este departamento de ejemplo.');
+  setStatus('Seleccioná nuevas fechas para este departamento.');
 });
 guestsSelect.addEventListener('change', () => { results.hidden = true; });
 $('#search-form').addEventListener('submit', showResults);
@@ -252,9 +252,9 @@ document.querySelectorAll('.choose-space').forEach((button) => {
 });
 $('#close-modal').addEventListener('click', closeModal);
 $('#finish-button').addEventListener('click', closeModal);
-$('#continue-button').addEventListener('click', () => { setStep(2); $('#demo-name').focus(); });
+$('#continue-button').addEventListener('click', () => { setStep(2); $('#guest-name').focus(); });
 $('#back-button').addEventListener('click', () => setStep(1));
-$('#demo-form').addEventListener('submit', (event) => { event.preventDefault(); setStep(3); });
+$('#guest-form').addEventListener('submit', (event) => { event.preventDefault(); setStep(3); });
 overlay.addEventListener('click', (event) => { if (event.target === overlay) closeModal(); });
 document.addEventListener('keydown', (event) => {
   if (event.key === 'Escape') {
