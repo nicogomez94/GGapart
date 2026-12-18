@@ -1,454 +1,108 @@
-<!DOCTYPE html>
-<html lang="es"> <!-- Cambiado a español -->
+<!doctype html>
+<html lang="es-AR">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>G&G Apartments</title>
-    <link rel="stylesheet" href="css/style.css">
-    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.15.3/css/all.min.css">
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#153d3d">
+  <meta name="description" content="G&G Apartments: explorá espacios y una experiencia ilustrativa de reserva en Buenos Aires.">
+  <title>G&G Apartments | Buenos Aires</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
+  <link rel="stylesheet" href="css/style.css">
+  <script src="js/script.js" defer></script>
 </head>
 <body>
-    <!-- Encabezado -->
-    <header>
-        <div class="top-bar">
-            <div class="contact-info">
-                <span><i class="fas fa-phone-alt"></i> +54 9 5229-1994</span>
-                <span><i class="far fa-envelope"></i> nicolasgomez94@gmail.com</span>
-            </div>
-            <div class="user-actions">
-                <select class="language" title="Idioma"> <!-- Añadido title -->
-                    <option>EN</option>
-                    <option selected>ES</option> <!-- Seleccionado Español -->
-                    <option>FR</option>
-                </select>
-                <select class="currency" title="Moneda"> <!-- Añadido title -->
-                    <option>USD</option>
-                    <option>EUR</option>
-                    <option>ARS</option> <!-- Cambiado a ARS -->
-                </select>
-                <a href="#" class="login-btn">Ingresar</a> <!-- Traducido -->
-            </div>
-        </div>
-        <nav class="main-nav">
-            <ul class="nav-links">
-                <li><a href="#"><b>+54 9 5229-1994</b></a></li> <!-- Traducido -->
-            </ul>
-            <div class="logo">
-                <img src="./assets/img/312197608_151596110908832_1179210662604263470_n.jpg" alt="Logo G&G Apartments"> <!-- Alt text mejorado -->
-                <h1>G&G Apartments</h1>
-            </div>
-            <div class="social-icons">
-                <a href="https://www.facebook.com/ggapartmentsba" aria-label="Facebook"><i class="fab fa-facebook-f"></i></a> <!-- Añadido aria-label -->
-                <a href="https://www.instagram.com/ggapartments/" aria-label="Instagram"><i class="fab fa-instagram"></i></a> <!-- Cambiado a Instagram y añadido aria-label -->
-            </div>
-        </nav>
-    </header>
+  <header class="site-header">
+    <a class="brand" href="#inicio" aria-label="G&G Apartments, volver al inicio">
+      <img src="assets/img/312197608_151596110908832_1179210662604263470_n.jpg" alt="" width="46" height="46">
+      <span>G&G <small>APARTMENTS</small></span>
+    </a>
+    <nav class="site-nav" aria-label="Navegación principal">
+      <a href="#espacios">Los espacios</a>
+      <a href="#experiencia">La experiencia</a>
+      <a href="#buscar">Disponibilidad</a>
+    </nav>
+    <a class="header-link" href="#buscar">Explorar fechas <i class="fa-solid fa-arrow-up-right-from-square" aria-hidden="true"></i></a>
+  </header>
 
-    <!-- Sección Principal -->
-    <section class="hero">
-        <div class="hero-content">
-            <h1>Disfruta tu Estadía en Buenos Aires</h1>
-            <p>Encuentra el apartamento perfecto para tu visita.</p>
-            <div class="breadcrumb">
-                <a href="#contact-form"><button class="book-now">Reservá Ahora</button></a>
-            </div>
+  <main id="inicio">
+    <section class="hero" aria-labelledby="hero-title">
+      <div class="hero-photo" role="img" aria-label="Vista panorámica de Buenos Aires"></div>
+      <div class="hero-shade"></div>
+      <div class="hero-inner">
+        <p class="eyebrow light"><span></span> BUENOS AIRES, A TU MANERA</p>
+        <h1 id="hero-title">La ciudad te espera.<br><em>Vivila desde adentro.</em></h1>
+        <p class="hero-copy">Espacios con personalidad para descubrir Buenos Aires con la libertad de sentirte en casa.</p>
+        <div class="hero-actions">
+          <a class="button button-cream" href="#buscar">Elegí tus fechas <i class="fa-solid fa-arrow-right" aria-hidden="true"></i></a>
+          <a class="hero-secondary" href="#espacios">Conocé los espacios <i class="fa-solid fa-arrow-down" aria-hidden="true"></i></a>
         </div>
+      </div>
+      <div class="hero-caption">G&G APARTMENTS <span>·</span> BUENOS AIRES</div>
     </section>
 
-    <!-- Formulario de Reserva -->
-    <section class="booking-form">
-        <div class="form-container">
-            <div class="form-group">
-                <label>LLEGADA</label> <!-- Traducido -->
-                <div class="date-input">
-                    <span class="day">22</span>
-                    <select class="month" title="Mes de llegada"> <!-- Añadido title -->
-                        <option selected>Dic</option>
-                        <!-- Añadir otros meses si es necesario -->
-                    </select>
-                </div>
-            </div>
-            <div class="form-group">
-                <label>SALIDA</label> <!-- Traducido -->
-                <div class="date-input">
-                    <span class="day">28</span>
-                    <select class="month" title="Mes de salida"> <!-- Añadido title -->
-                        <option selected>Dic</option>
-                        <!-- Añadir otros meses si es necesario -->
-                    </select>
-                </div>
-            </div>
-            <div class="form-group">
-                <label>HUÉSPEDES</label> <!-- Traducido -->
-                <div class="guest-input">
-                    <span>02</span>
-                    <!-- Podría ser un input type="number" o select -->
-                </div>
-            </div>
-            <button class="availability-btn">VER DISPONIBILIDAD</button> <!-- Traducido -->
+    <section class="booking-section" id="buscar" aria-labelledby="booking-heading">
+      <div class="section-intro">
+        <div><p class="eyebrow">EMPEZÁ A IMAGINAR TU VIAJE</p><h2 id="booking-heading">Tu próxima estadía <em>empieza acá.</em></h2></div>
+        <p>Seleccioná un espacio y probá el recorrido de reserva con fechas y disponibilidad de ejemplo.</p>
+      </div>
+      <div class="booking-box">
+        <div class="demo-strip"><i class="fa-solid fa-wand-magic-sparkles" aria-hidden="true"></i> Experiencia de demostración · Fechas, precios y reservas ficticias</div>
+        <form id="search-form" class="search-form" novalidate>
+          <label class="search-control apartment-control" for="apartment">
+            <i class="fa-solid fa-building" aria-hidden="true"></i>
+            <span><small>DEPARTAMENTO</small><select id="apartment"><option value="all">Todos los espacios</option><option value="centro">Loft del Centro</option><option value="recoleta">Estudio Recoleta</option><option value="palermo">Casa Palermo</option></select></span>
+          </label>
+          <button type="button" class="search-control date-control" id="arrival-button" aria-haspopup="dialog" aria-controls="calendar">
+            <i class="fa-regular fa-calendar" aria-hidden="true"></i><span><small>LLEGADA</small><strong id="arrival-label">Elegí una fecha</strong></span>
+          </button>
+          <button type="button" class="search-control date-control" id="departure-button" aria-haspopup="dialog" aria-controls="calendar">
+            <i class="fa-regular fa-calendar-check" aria-hidden="true"></i><span><small>SALIDA</small><strong id="departure-label">Elegí una fecha</strong></span>
+          </button>
+          <label class="search-control guest-control" for="guests">
+            <i class="fa-solid fa-user-group" aria-hidden="true"></i><span><small>HUÉSPEDES</small><select id="guests"><option value="1">1 huésped</option><option value="2" selected>2 huéspedes</option><option value="3">3 huéspedes</option><option value="4">4 huéspedes</option></select></span>
+          </label>
+          <button class="button button-dark search-button" type="submit">Buscar opciones <i class="fa-solid fa-arrow-right" aria-hidden="true"></i></button>
+        </form>
+        <p id="search-status" class="search-status" role="status">Elegí llegada y salida en el calendario para ver los espacios.</p>
+        <div id="calendar" class="calendar" role="dialog" aria-label="Elegir fechas" aria-modal="false" hidden>
+          <div class="calendar-heading"><div><strong>Elegí tu estadía</strong><small>Disponibilidad simulada</small></div><button type="button" class="icon-button" id="close-calendar" aria-label="Cerrar calendario"><i class="fa-solid fa-xmark" aria-hidden="true"></i></button></div>
+          <div class="calendar-navigation"><button type="button" class="icon-button" id="previous-month" aria-label="Mes anterior"><i class="fa-solid fa-chevron-left" aria-hidden="true"></i></button><strong id="calendar-month"></strong><button type="button" class="icon-button" id="next-month" aria-label="Mes siguiente"><i class="fa-solid fa-chevron-right" aria-hidden="true"></i></button></div>
+          <div class="weekday-labels" aria-hidden="true"><span>L</span><span>M</span><span>M</span><span>J</span><span>V</span><span>S</span><span>D</span></div>
+          <div id="calendar-days" class="calendar-days"></div>
+          <div class="calendar-bottom"><span>Los días tachados son no disponibles en esta simulación.</span><button type="button" id="done-calendar">Listo <i class="fa-solid fa-arrow-right" aria-hidden="true"></i></button></div>
         </div>
+      </div>
+      <div id="results" class="results" aria-live="polite" hidden></div>
     </section>
 
-    <!-- Listado de Apartamentos -->
-    <section class="room-listings">
-        <h2 class="main-header-listings">Alojamientos Destacados</h2>
-        <div class="room-card">
-            <div class="room-image">
-                <img src="assets/img/tucuman.jpg" alt="Apartamento Obelisco River View"> <!-- Alt text mejorado -->
-            </div>
-            <div class="room-details">
-                <div class="rating">
-                    <span class="stars">★★★★★</span>
-                    <span class="review-count">12 Reseñas</span> <!-- Traducido -->
-                </div>
-                <h2>Obelisco River View</h2>
-                <p>Disfruta de vistas increíbles y confort en pleno centro de Buenos Aires. Ideal para tu visita turística o de negocios.</p> <!-- Descripción ejemplo -->
-                <div class="price">
-                    <span class="starts-from">Desde</span> <!-- Traducido -->
-                    <span class="amount">$45</span>
-                    <span class="per-night">/ NOCHE</span> <!-- Traducido -->
-                </div>
-                <div class="room-info">
-                    <div class="info-item">
-                        <div class="label">ESTADO</div> <!-- Traducido -->
-                        <div class="value">Disponible</div> <!-- Traducido -->
-                    </div>
-                    <div class="info-item">
-                        <div class="label">PAGO</div> <!-- Traducido -->
-                        <div class="value">30% Adelantado</div> <!-- Traducido -->
-                    </div>
-                    <div class="info-item">
-                        <div class="label">HUÉSPEDES</div> <!-- Traducido -->
-                        <div class="value">4</div>
-                    </div>
-                    <div class="info-item">
-                        <div class="label">CAMAS</div> <!-- Traducido -->
-                        <div class="value">3</div>
-                    </div>
-                </div>
-                <div class="room-actions">
-                    <a href="obelisco-river-view.html"><button class="book-now">VER DETALLES</button></a> <!-- Cambiado texto y añadido enlace -->
-                </div>
-            </div>
-        </div>
+    <section class="spaces-section" id="espacios" aria-labelledby="spaces-heading">
+      <div class="section-intro"><div><p class="eyebrow">ESPACIOS PARA HACERLOS TUYOS</p><h2 id="spaces-heading">Cada viaje, <em>un lugar.</em></h2></div><p>Tres formas de instalarte en la ciudad. Los nombres y detalles son ilustrativos.</p></div>
+      <div class="space-grid">
+        <article class="space-card"><div class="space-image"><img src="assets/img/maipu.jpeg" alt="Departamento luminoso con comedor" loading="lazy"><span>Centro</span></div><div class="space-title"><div><small>HASTA 4 HUÉSPEDES</small><h3>Loft del Centro</h3></div><button type="button" class="round-button choose-space" data-apartment="centro" aria-label="Ver fechas del Loft del Centro"><i class="fa-solid fa-arrow-up-right-from-square" aria-hidden="true"></i></button></div><p>Espacio y calma para volver después de recorrer la ciudad.</p></article>
+        <article class="space-card"><div class="space-image"><img src="assets/img/riobamba.jpeg" alt="Departamento cálido con sala de estar" loading="lazy"><span>Recoleta</span></div><div class="space-title"><div><small>HASTA 2 HUÉSPEDES</small><h3>Estudio Recoleta</h3></div><button type="button" class="round-button choose-space" data-apartment="recoleta" aria-label="Ver fechas del Estudio Recoleta"><i class="fa-solid fa-arrow-up-right-from-square" aria-hidden="true"></i></button></div><p>Un refugio sereno para descubrir el barrio a pie.</p></article>
+        <article class="space-card"><div class="space-image"><img src="assets/img/palermo.jpeg" alt="Departamento con balcón y luz natural" loading="lazy"><span>Palermo</span></div><div class="space-title"><div><small>HASTA 3 HUÉSPEDES</small><h3>Casa Palermo</h3></div><button type="button" class="round-button choose-space" data-apartment="palermo" aria-label="Ver fechas de Casa Palermo"><i class="fa-solid fa-arrow-up-right-from-square" aria-hidden="true"></i></button></div><p>Luz natural y un rincón propio en un barrio vibrante.</p></article>
+      </div>
+    </section>
 
-        <div class="room-card">
-            <div class="room-details">
-                <div class="rating">
-                    <span class="stars">★★★★☆</span> <!-- Ejemplo rating -->
-                    <span class="review-count">8 Reseñas</span> <!-- Traducido -->
-                </div>
-                <h2>Recoleta Cozy Studio</h2> <!-- Nombre ejemplo -->
-                <p>Acogedor estudio en el corazón de Recoleta. Ideal para parejas o viajeros solos que buscan confort y ubicación.</p> <!-- Descripción actualizada -->
-                <div class="price">
-                    <span class="starts-from">Desde</span> <!-- Traducido -->
-                    <span class="amount">$32</span> <!-- Precio ejemplo -->
-                    <span class="per-night">/ NOCHE</span> <!-- Traducido -->
-                </div>
-                <div class="room-info">
-                    <div class="info-item">
-                        <div class="label">ESTADO</div> <!-- Traducido -->
-                        <div class="value">Disponible</div> <!-- Traducido -->
-                    </div>
-                    <div class="info-item">
-                        <div class="label">PAGO</div> <!-- Traducido -->
-                        <div class="value">30% Adelantado</div> <!-- Traducido -->
-                    </div>
-                    <div class="info-item">
-                        <div class="label">HUÉSPEDES</div> <!-- Traducido -->
-                        <div class="value">2</div> <!-- Ejemplo -->
-                    </div>
-                    <div class="info-item">
-                        <div class="label">CAMAS</div> <!-- Traducido -->
-                        <div class="value">1</div> <!-- Ejemplo -->
-                    </div>
-                </div>
-                <div class="room-actions">
-                     <a href="recoleta-cozy-studio.html"><button class="book-now">VER DETALLES</button></a> <!-- Cambiado texto y añadido enlace -->
-                </div>
-            </div>
-            <div class="room-image">
-                <img src="assets/img/arenales.jpg" alt="Apartamento Recoleta Chic"> <!-- Alt text mejorado -->
-            </div>
-        </div>
+    <section class="experience-section" id="experiencia" aria-labelledby="experience-heading">
+      <div class="experience-image"><img src="assets/img/tucuman.jpg" alt="Dormitorio con amplios ventanales y vista urbana" loading="lazy"><span>VIVÍ BUENOS AIRES A TU RITMO</span></div>
+      <div class="experience-content"><p class="eyebrow">LA CIUDAD TE ESPERA</p><h2 id="experience-heading">El placer de estar <em>donde querés estar.</em></h2><p>Tiempo para perderte en las calles, descubrir nuevos favoritos y tener un espacio al que siempre dan ganas de volver.</p><div class="experience-points"><div><i class="fa-solid fa-location-dot" aria-hidden="true"></i> Barrios para explorar</div><div><i class="fa-solid fa-door-open" aria-hidden="true"></i> Espacios para sentirte en casa</div><div><i class="fa-regular fa-calendar-days" aria-hidden="true"></i> Un recorrido de reserva simple</div></div><a class="button button-outline" href="#buscar">Explorar fechas <i class="fa-solid fa-arrow-right" aria-hidden="true"></i></a></div>
+    </section>
+  </main>
 
-        <div class="room-card">
-            <div class="room-image">
-                <img src="assets/img/palermo.jpeg" alt="Apartamento Palermo Soho"> <!-- Alt text mejorado -->
-            </div>
-            <div class="room-details">
-                <div class="rating">
-                    <span class="stars">★★★★★</span> <!-- Ejemplo -->
-                    <span class="review-count">15 Reseñas</span> <!-- Traducido -->
-                </div>
-                <h2>Palermo Luxury Apartament</h2> <!-- Nombre ejemplo -->
-                <p>Vive la movida de Palermo Soho en este departamento moderno y luminoso. Rodeado de bares, restaurantes y tiendas de diseño.</p> <!-- Descripción ejemplo -->
-                <div class="price">
-                    <span class="starts-from">Desde</span> <!-- Traducido -->
-                    <span class="amount">$60</span> <!-- Precio ejemplo -->
-                    <span class="per-night">/ NOCHE</span> <!-- Traducido -->
-                </div>
-                <div class="room-info">
-                    <div class="info-item">
-                        <div class="label">ESTADO</div> <!-- Traducido -->
-                        <div class="value">Disponible</div> <!-- Traducido -->
-                    </div>
-                    <div class="info-item">
-                        <div class="label">PAGO</div> <!-- Traducido -->
-                        <div class="value">30% Adelantado</div> <!-- Traducido -->
-                    </div>
-                    <div class="info-item">
-                        <div class="label">HUÉSPEDES</div> <!-- Traducido -->
-                        <div class="value">3</div> <!-- Ejemplo -->
-                    </div>
-                    <div class="info-item">
-                        <div class="label">CAMAS</div> <!-- Traducido -->
-                        <div class="value">2</div> <!-- Ejemplo -->
-                    </div>
-                </div>
-                <div class="room-actions">
-                     <a href="palermo-luxury-apartament.html"><button class="book-now">VER DETALLES</button></a> <!-- Cambiado texto y añadido enlace -->
-                </div>
-            </div>
-        </div>
+  <footer class="site-footer"><div class="footer-main"><div><strong>G&G Apartments</strong><p>Buenos Aires, a tu manera.</p></div><a href="#inicio">Volver arriba <i class="fa-solid fa-arrow-up" aria-hidden="true"></i></a></div><p class="footer-note">Sitio ilustrativo. No muestra disponibilidad real ni procesa reservas, pagos o consultas.</p><div class="footer-credit">Hecho por <a href="https://zigodev.com.ar" target="_blank" rel="noopener noreferrer">zigodev</a></div></footer>
 
-        <div class="room-card">
-            <div class="room-details">
-                <div class="rating">
-                    <span class="stars">★★★★★</span> <!-- Ejemplo -->
-                    <span class="review-count">5 Reseñas</span> <!-- Traducido -->
-                </div>
-                <h2>Paseo de la Cisterna</h2> <!-- Nombre ejemplo -->
-                <p>Descubre la historia de San Telmo alojándote en este apartamento único sobre el Paseo de la Cisterna. Combina lo antiguo con lo moderno.</p> <!-- Descripción actualizada -->
-                <div class="price">
-                    <span class="starts-from">Desde</span> <!-- Traducido -->
-                    <span class="amount">$35</span> <!-- Precio ejemplo -->
-                    <span class="per-night">/ NOCHE</span> <!-- Traducido -->
-                </div>
-                <div class="room-info">
-                    <div class="info-item">
-                        <div class="label">ESTADO</div> <!-- Traducido -->
-                        <div class="value">Disponible</div> <!-- Traducido -->
-                    </div>
-                    <div class="info-item">
-                        <div class="label">PAGO</div> <!-- Traducido -->
-                        <div class="value">30% Adelantado</div> <!-- Traducido -->
-                    </div>
-                    <div class="info-item">
-                        <div class="label">HUÉSPEDES</div> <!-- Traducido -->
-                        <div class="value">2</div> <!-- Ejemplo -->
-                    </div>
-                    <div class="info-item">
-                        <div class="label">CAMAS</div> <!-- Traducido -->
-                        <div class="value">1</div> <!-- Ejemplo -->
-                    </div>
-                </div>
-                <div class="room-actions">
-                     <a href="paseo-de-la-cisterna.html"><button class="book-now">VER DETALLES</button></a> <!-- Cambiado texto y añadido enlace -->
-                </div>
-            </div>
-            <div class="room-image">
-                <img src="assets/img/moreno.jpeg" alt="Estudio San Telmo Colonial"> <!-- Alt text mejorado -->
-            </div>
-        </div>
-
-        <div class="room-card">
-            <div class="room-image">
-                <img src="assets/img/riobamba.jpeg" alt="Apartamento Recoleta Luxury"> <!-- Alt text actualizado -->
-            </div>
-            <div class="room-details">
-                <div class="rating">
-                    <span class="stars">★★★★★</span> <!-- Ejemplo -->
-                    <span class="review-count">15 Reseñas</span> <!-- Traducido -->
-                </div>
-                <h2>Recoleta Luxury Apartament</h2> <!-- Nombre ejemplo -->
-                <p>Lujo y sofisticación en Recoleta. Disfruta de amplios espacios y diseño exclusivo cerca de las mejores atracciones.</p> <!-- Descripción actualizada -->
-                <div class="price">
-                    <span class="starts-from">Desde</span> <!-- Traducido -->
-                    <span class="amount">$60</span> <!-- Precio ejemplo -->
-                    <span class="per-night">/ NOCHE</span> <!-- Traducido -->
-                </div>
-                <div class="room-info">
-                    <div class="info-item">
-                        <div class="label">ESTADO</div> <!-- Traducido -->
-                        <div class="value">Disponible</div> <!-- Traducido -->
-                    </div>
-                    <div class="info-item">
-                        <div class="label">PAGO</div> <!-- Traducido -->
-                        <div class="value">30% Adelantado</div> <!-- Traducido -->
-                    </div>
-                    <div class="info-item">
-                        <div class="label">HUÉSPEDES</div> <!-- Traducido -->
-                        <div class="value">3</div> <!-- Ejemplo -->
-                    </div>
-                    <div class="info-item">
-                        <div class="label">CAMAS</div> <!-- Traducido -->
-                        <div class="value">2</div> <!-- Ejemplo -->
-                    </div>
-                </div>
-                <div class="room-actions">
-                     <a href="recoleta-luxury-apartament.html"><button class="book-now">VER DETALLES</button></a> <!-- Cambiado texto y añadido enlace -->
-                </div>
-            </div>
-        </div>
-
-        <div class="room-card">
-            <div class="room-details">
-                <div class="rating">
-                    <span class="stars">★★★★★</span> <!-- Ejemplo -->
-                    <span class="review-count">5 Reseñas</span> <!-- Traducido -->
-                </div>
-                <h2>Obelisco Perfect Location</h2> <!-- Nombre ejemplo -->
-                <p>Ubicación inmejorable a pasos del Obelisco. Confort y acceso a todo lo que Buenos Aires tiene para ofrecer.</p> <!-- Descripción actualizada -->
-                <div class="price">
-                    <span class="starts-from">Desde</span> <!-- Traducido -->
-                    <span class="amount">$55</span> <!-- Precio ejemplo -->
-                    <span class="per-night">/ NOCHE</span> <!-- Traducido -->
-                </div>
-                <div class="room-info">
-                    <div class="info-item">
-                        <div class="label">ESTADO</div> <!-- Traducido -->
-                        <div class="value">Disponible</div> <!-- Traducido -->
-                    </div>
-                    <div class="info-item">
-                        <div class="label">PAGO</div> <!-- Traducido -->
-                        <div class="value">30% Adelantado</div> <!-- Traducido -->
-                    </div>
-                    <div class="info-item">
-                        <div class="label">HUÉSPEDES</div> <!-- Traducido -->
-                        <div class="value">2</div> <!-- Ejemplo -->
-                    </div>
-                    <div class="info-item">
-                        <div class="label">CAMAS</div> <!-- Traducido -->
-                        <div class="value">1</div> <!-- Ejemplo -->
-                    </div>
-                </div>
-                <div class="room-actions">
-                     <a href="obelisco-perfect-location.html"><button class="book-now">VER DETALLES</button></a> <!-- Cambiado texto y añadido enlace -->
-                </div>
-            </div>
-            <div class="room-image">
-                <img src="assets/img/maipu.jpeg" alt="Obelisco Perfect Location"> <!-- Alt text actualizado -->
-            </div>
-        </div>
-
-        <div class="room-card">
-            <div class="room-image">
-                <img src="assets/fotos dptos/paraguay/6cef6e67-c630-456b-b4b6-25375463c030.jpg" alt="Apartamento Recoleta Perfect Location">
-            </div>
-            <div class="room-details">
-                <div class="rating">
-                    <span class="stars">★★★★★</span>
-                    <span class="review-count">8 Reseñas</span>
-                </div>
-                <h2>Recoleta Perfect Location</h2>
-                <p>Elegancia y comodidad en el corazón de Recoleta. A pasos del Cementerio de la Recoleta y rodeado de cafeterías tradicionales y galerías de arte.</p>
-                <div class="price">
-                    <span class="starts-from">Desde</span>
-                    <span class="amount">$65</span>
-                    <span class="per-night">/ NOCHE</span>
-                </div>
-                <div class="room-info">
-                    <div class="info-item">
-                        <div class="label">ESTADO</div>
-                        <div class="value">Disponible</div>
-                    </div>
-                    <div class="info-item">
-                        <div class="label">PAGO</div>
-                        <div class="value">30% Adelantado</div>
-                    </div>
-                    <div class="info-item">
-                        <div class="label">HUÉSPEDES</div>
-                        <div class="value">4</div>
-                    </div>
-                    <div class="info-item">
-                        <div class="label">CAMAS</div>
-                        <div class="value">2</div>
-                    </div>
-                </div>
-                <div class="room-actions">
-                     <a href="recoleta-perfect-location.html"><button class="book-now">VER DETALLES</button></a>
-                </div>
-            </div>
-        </div>
-
-    </section> <!-- Cierre de Listado de Apartamentos -->
-
-    <div class="more-info">
-        <a href="https://www.instagram.com/ggapartments/"><button class="book-now">VER MÁS</button></a> <!-- Cambiado texto y añadido enlace -->
+  <div id="booking-overlay" class="booking-overlay" hidden>
+    <div class="booking-modal" role="dialog" aria-modal="true" aria-labelledby="modal-title">
+      <button type="button" id="close-modal" class="icon-button modal-close" aria-label="Cerrar"><i class="fa-solid fa-xmark" aria-hidden="true"></i></button>
+      <div class="modal-progress"><span id="progress-1">1. Resumen</span><span id="progress-2">2. Tus datos</span><span id="progress-3">3. Final</span></div>
+      <div id="modal-step-1" class="modal-step"><p class="eyebrow">TU ESTADÍA DE EJEMPLO</p><h2 id="modal-title">Un paso más cerca de Buenos Aires.</h2><div id="booking-summary" class="booking-summary"></div><p class="modal-note"><i class="fa-solid fa-circle-info" aria-hidden="true"></i> Fechas, valores y disponibilidad ficticios.</p><button type="button" class="button button-dark modal-action" id="continue-button">Continuar <i class="fa-solid fa-arrow-right" aria-hidden="true"></i></button></div>
+      <div id="modal-step-2" class="modal-step" hidden><p class="eyebrow">DATOS ILUSTRATIVOS</p><h2>Así se vería el siguiente paso.</h2><p>Podés editar estos campos. Ningún dato se guarda ni se envía.</p><form id="demo-form"><label>Nombre de ejemplo<input id="demo-name" type="text" value="Alex Ejemplo" autocomplete="off" required></label><label>Email de ejemplo<input type="email" value="alex@ejemplo.test" autocomplete="off" required></label><div class="modal-actions"><button type="button" class="button button-outline" id="back-button">Volver</button><button type="submit" class="button button-dark">Finalizar simulación <i class="fa-solid fa-arrow-right" aria-hidden="true"></i></button></div></form></div>
+      <div id="modal-step-3" class="modal-step modal-final" hidden><div class="final-icon"><i class="fa-solid fa-check" aria-hidden="true"></i></div><p class="eyebrow">RECORRIDO COMPLETADO</p><h2>Así de simple sería reservar.</h2><p>Esta fue una simulación. No se creó ninguna reserva, no se bloquearon fechas y no se enviaron datos.</p><button type="button" class="button button-dark modal-action" id="finish-button">Volver al sitio <i class="fa-solid fa-arrow-right" aria-hidden="true"></i></button></div>
     </div>
-
-    <!-- Sección Destacados Cercanos -->
-    <section class="nearby-highlights">
-        <h2 class="section-title">CERCA DE LO MEJOR DE BUENOS AIRES</h2>
-        <div class="highlights-container">
-            <div class="highlight-card">
-                <img src="./assets/img/congreso.avif" alt="Puntos Turísticos - Teatro Colón">
-                <h3>PUNTOS TURISTICOS</h3>
-                <p>Departamentos ubicados a pocas cuadras de puntos característicos de Buenos Aires, como el Obelisco, Puerto Madero o el Teatro Colón.</p>
-            </div>
-            <div class="highlight-card">
-                <img src="./assets/img/bondi.avif" alt="Transporte Público">
-                <h3>TRANSPORTE PUBLICO</h3>
-                <p>Ubicación privilegiada, a metros del subte B estación Florida, y a sólo 3 cuadras de las líneas de subte A, B, C, D, y E. Gran cantidad de colectivos cercanos (24, 76, 146, 105, 99, 140, 111, 39, 59, 67, 10, 17, 60, 29, 2, 64, 33, 70, 100, 129, 152, entre otros).</p>
-            </div>
-            <div class="highlight-card">
-                <img src="./assets/img/guerrin.webp" alt="Opciones Gastronómicas - Pizzería Güerrin">
-                <h3>OPCIONES GASTRONÓMICAS</h3>
-                <p>Cerca de restaurantes emblemáticos de la ciudad de Buenos Aires, como Pizzería Güerrín, Café Tortoni o el Palacio de la Pizza.</p>
-            </div>
-        </div>
-    </section>
-    <!-- Fin de Sección Destacados Cercanos -->
-
-    <!-- Sección Formulario de Contacto -->
-    <section id="contact-form" class="contact-form-section">
-        <div class="contact-container">
-            <h2 class="contact-header">Contacto</h2>
-            <p class="contact-subtext">¿Tienes alguna pregunta? No dudes en contactarnos.</p>
-
-            <form class="contact-form" action="https://formspree.io/f/xldbjqoz" method="POST">
-                <div class="form-row">
-                    <div class="input-group">
-                        <label for="name">Nombre</label>
-                        <input type="text" id="name" name="name" required>
-                    </div>
-                    <div class="input-group">
-                        <label for="email">Email</label>
-                        <input type="email" id="email" name="email" required>
-                    </div>
-                </div>
-
-                <div class="input-group">
-                    <label for="subject">Asunto</label>
-                    <input type="text" id="subject" name="subject">
-                </div>
-
-                <div class="input-group">
-                    <label for="message">Mensaje</label>
-                    <textarea id="message" name="message" rows="6" required></textarea>
-                </div>
-
-                <button type="submit" class="submit-btn">ENVIAR MENSAJE</button>
-            </form>
-        </div>
-    </section>
-    <!-- Fin de Sección Formulario de Contacto -->
-
-    <!-- Pie de Página -->
-    <footer>
-        <div class="bottom-footer">
-            <div class="copyright">
-                <img src="./assets/img/312197608_151596110908832_1179210662604263470_n.jpg" alt="Logo G&G Apartments"> <!-- Actualizado -->
-                <span>G&G Apartments</span>
-                <p>Diseñado por <strong><a href="zigodev.com.ar">Zigo Dev</a></strong> © 2025</p> <!-- Actualizado -->
-            </div>
-            <div class="social-icons">
-                <span>Síguenos</span> <!-- Traducido -->
-                <a href="https://www.facebook.com/ggapartmentsba" aria-label="Facebook"><i class="fab fa-facebook-f"></i></a>
-                <a href="https://www.instagram.com/ggapartments/" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
-            </div>
-        </div>
-    </footer>
+  </div>
 </body>
 </html>
