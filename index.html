@@ -9,7 +9,7 @@
   <link rel="icon" type="image/png" href="assets/img/favicon.png">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@400;500;600&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
   <link rel="stylesheet" href="css/style.css">
   <script src="js/script.js" defer></script>
@@ -53,7 +53,7 @@
         <form id="search-form" class="search-form" novalidate>
           <label class="search-control apartment-control" for="apartment">
             <i class="fa-solid fa-building" aria-hidden="true"></i>
-            <span><small>DEPARTAMENTO</small><select id="apartment"><option value="all">Todos los espacios</option><option value="centro">Loft del Centro</option><option value="recoleta">Estudio Recoleta</option><option value="palermo">Casa Palermo</option></select></span>
+            <span><small>DEPARTAMENTO</small><select id="apartment"><option value="all">Todos los espacios</option><option value="centro">Loft del Centro</option><option value="recoleta">Estudio Recoleta</option><option value="palermo">Casa Palermo</option><option value="recoleta-perfect">Recoleta Perfect Location</option></select></span>
           </label>
           <button type="button" class="search-control date-control" id="arrival-button" aria-haspopup="dialog" aria-controls="calendar">
             <i class="fa-regular fa-calendar" aria-hidden="true"></i><span><small>LLEGADA</small><strong id="arrival-label">Elegí una fecha</strong></span>
@@ -72,37 +72,44 @@
           <div class="calendar-navigation"><button type="button" class="icon-button" id="previous-month" aria-label="Mes anterior"><i class="fa-solid fa-chevron-left" aria-hidden="true"></i></button><strong id="calendar-month"></strong><button type="button" class="icon-button" id="next-month" aria-label="Mes siguiente"><i class="fa-solid fa-chevron-right" aria-hidden="true"></i></button></div>
           <div class="weekday-labels" aria-hidden="true"><span>L</span><span>M</span><span>M</span><span>J</span><span>V</span><span>S</span><span>D</span></div>
           <div id="calendar-days" class="calendar-days"></div>
-          <div class="calendar-bottom"><span>Los días tachados no están disponibles.</span><button type="button" id="done-calendar">Listo <i class="fa-solid fa-arrow-right" aria-hidden="true"></i></button></div>
+          <div class="calendar-bottom"><span>Elegí una fecha de llegada y otra de salida.</span><button type="button" id="done-calendar">Listo <i class="fa-solid fa-arrow-right" aria-hidden="true"></i></button></div>
         </div>
       </div>
       <div id="results" class="results" aria-live="polite" hidden></div>
     </section>
 
     <section class="spaces-section" id="espacios" aria-labelledby="spaces-heading">
-      <div class="section-intro"><div><p class="eyebrow">ESPACIOS PARA HACERLOS TUYOS</p><h2 id="spaces-heading">Cada viaje, <em>un lugar.</em></h2></div><p>Tres formas de instalarte en la ciudad y hacerla tuya.</p></div>
+      <div class="section-intro"><div><p class="eyebrow">ESPACIOS PARA HACERLOS TUYOS</p><h2 id="spaces-heading">Cada viaje, <em>un lugar.</em></h2></div><p>Cuatro formas de instalarte en la ciudad y hacerla tuya.</p></div>
       <div class="space-grid">
         <article class="space-card"><div class="space-image"><img src="assets/img/maipu.jpeg" alt="Departamento luminoso con comedor" loading="lazy"><span>Centro</span></div><div class="space-title"><div><small>HASTA 4 HUÉSPEDES</small><h3>Loft del Centro</h3></div><button type="button" class="round-button choose-space" data-apartment="centro" aria-label="Ver fechas del Loft del Centro"><i class="fa-solid fa-arrow-up-right-from-square" aria-hidden="true"></i></button></div><p>Espacio y calma para volver después de recorrer la ciudad.</p></article>
         <article class="space-card"><div class="space-image"><img src="assets/img/riobamba.jpeg" alt="Departamento cálido con sala de estar" loading="lazy"><span>Recoleta</span></div><div class="space-title"><div><small>HASTA 2 HUÉSPEDES</small><h3>Estudio Recoleta</h3></div><button type="button" class="round-button choose-space" data-apartment="recoleta" aria-label="Ver fechas del Estudio Recoleta"><i class="fa-solid fa-arrow-up-right-from-square" aria-hidden="true"></i></button></div><p>Un refugio sereno para descubrir el barrio a pie.</p></article>
         <article class="space-card"><div class="space-image"><img src="assets/img/palermo.jpeg" alt="Departamento con balcón y luz natural" loading="lazy"><span>Palermo</span></div><div class="space-title"><div><small>HASTA 3 HUÉSPEDES</small><h3>Casa Palermo</h3></div><button type="button" class="round-button choose-space" data-apartment="palermo" aria-label="Ver fechas de Casa Palermo"><i class="fa-solid fa-arrow-up-right-from-square" aria-hidden="true"></i></button></div><p>Luz natural y un rincón propio en un barrio vibrante.</p></article>
+        <article class="space-card">
+          <div class="space-image">
+            <img src="assets/img/recoleta-perfect-location.webp" alt="Dormitorio de Recoleta Perfect Location" loading="lazy">
+            <span>Recoleta</span>
+          </div>
+          <div class="space-title">
+            <div>
+              <small>HASTA 4 HUÉSPEDES</small>
+              <h3>Recoleta Perfect Location</h3>
+            </div>
+            <button type="button" class="round-button choose-space" data-apartment="recoleta-perfect" aria-label="Ver fechas de Recoleta Perfect Location">
+              <i class="fa-solid fa-arrow-up-right-from-square" aria-hidden="true"></i>
+            </button>
+          </div>
+          <p>Un espacio luminoso con balcón para disfrutar de Recoleta.</p>
+        </article>
       </div>
     </section>
 
     <section class="experience-section" id="experiencia" aria-labelledby="experience-heading">
       <div class="experience-image"><img src="assets/img/tucuman.jpg" alt="Dormitorio con amplios ventanales y vista urbana" loading="lazy"><span>VIVÍ BUENOS AIRES A TU RITMO</span></div>
-      <div class="experience-content"><p class="eyebrow">LA CIUDAD TE ESPERA</p><h2 id="experience-heading">El placer de estar <em>donde querés estar.</em></h2><p>Tiempo para perderte en las calles, descubrir nuevos favoritos y tener un espacio al que siempre dan ganas de volver.</p><div class="experience-points"><div><i class="fa-solid fa-location-dot" aria-hidden="true"></i> Barrios para explorar</div><div><i class="fa-solid fa-door-open" aria-hidden="true"></i> Espacios para sentirte en casa</div><div><i class="fa-regular fa-calendar-days" aria-hidden="true"></i> Un recorrido de reserva simple</div></div><a class="button button-outline" href="#buscar">Explorar fechas <i class="fa-solid fa-arrow-right" aria-hidden="true"></i></a></div>
+      <div class="experience-content"><p class="eyebrow">LA CIUDAD TE ESPERA</p><h2 id="experience-heading">El placer de estar <em>donde querés estar.</em></h2><p>Tiempo para perderte en las calles, descubrir nuevos favoritos y tener un espacio al que siempre dan ganas de volver.</p><div class="experience-points"><div><i class="fa-solid fa-location-dot" aria-hidden="true"></i> Barrios para explorar</div><div><i class="fa-solid fa-door-open" aria-hidden="true"></i> Espacios para sentirte en casa</div><div><i class="fa-regular fa-calendar-days" aria-hidden="true"></i> Una búsqueda de fechas simple</div></div><a class="button button-outline" href="#buscar">Explorar fechas <i class="fa-solid fa-arrow-right" aria-hidden="true"></i></a></div>
     </section>
   </main>
 
   <footer class="site-footer"><div class="footer-main"><div><strong>G&G Apartments</strong><p>Buenos Aires, a tu manera.</p></div><a href="#inicio">Volver arriba <i class="fa-solid fa-arrow-up" aria-hidden="true"></i></a></div><div class="footer-credit">Hecho por <a href="https://zigodev.com.ar" target="_blank" rel="noopener noreferrer">zigodev</a></div></footer>
 
-  <div id="booking-overlay" class="booking-overlay" hidden>
-    <div class="booking-modal" role="dialog" aria-modal="true" aria-labelledby="modal-title">
-      <button type="button" id="close-modal" class="icon-button modal-close" aria-label="Cerrar"><i class="fa-solid fa-xmark" aria-hidden="true"></i></button>
-      <div class="modal-progress"><span id="progress-1">1. Resumen</span><span id="progress-2">2. Tus datos</span><span id="progress-3">3. Final</span></div>
-      <div id="modal-step-1" class="modal-step"><p class="eyebrow">TU ESTADÍA</p><h2 id="modal-title">Un paso más cerca de Buenos Aires.</h2><div id="booking-summary" class="booking-summary"></div><button type="button" class="button button-dark modal-action" id="continue-button">Continuar <i class="fa-solid fa-arrow-right" aria-hidden="true"></i></button></div>
-      <div id="modal-step-2" class="modal-step" hidden><p class="eyebrow">TUS DATOS</p><h2>Contanos quién va a viajar.</h2><p>Completá tus datos para revisar tu elección.</p><form id="guest-form"><label>Nombre<input id="guest-name" type="text" autocomplete="off" required></label><label>Email<input type="email" autocomplete="off" required></label><div class="modal-actions"><button type="button" class="button button-outline" id="back-button">Volver</button><button type="submit" class="button button-dark">Ver resumen <i class="fa-solid fa-arrow-right" aria-hidden="true"></i></button></div></form></div>
-      <div id="modal-step-3" class="modal-step modal-final" hidden><div class="final-icon"><i class="fa-solid fa-check" aria-hidden="true"></i></div><p class="eyebrow">TU SELECCIÓN</p><h2>Todo listo para tu estadía.</h2><p>Revisaste los detalles de tu viaje. Podés seguir explorando otros espacios y fechas cuando quieras.</p><button type="button" class="button button-dark modal-action" id="finish-button">Volver al sitio <i class="fa-solid fa-arrow-right" aria-hidden="true"></i></button></div>
-    </div>
-  </div>
 </body>
 </html>
