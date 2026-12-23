@@ -3,7 +3,7 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="theme-color" content="#153d3d">
+  <meta name="theme-color" content="#7e3f8f">
   <meta name="description" content="G&G Apartments: explorá espacios y fechas para tu estadía en Buenos Aires.">
   <title>G&G Apartments | Buenos Aires</title>
   <link rel="icon" type="image/png" href="assets/img/favicon.png">
@@ -53,7 +53,7 @@
         <form id="search-form" class="search-form" novalidate>
           <label class="search-control apartment-control" for="apartment">
             <i class="fa-solid fa-building" aria-hidden="true"></i>
-            <span><small>DEPARTAMENTO</small><select id="apartment"><option value="all">Todos los espacios</option><option value="centro">Loft del Centro</option><option value="recoleta">Estudio Recoleta</option><option value="palermo">Casa Palermo</option><option value="recoleta-perfect">Recoleta Perfect Location</option></select></span>
+            <span><small>DEPARTAMENTO</small><select id="apartment"><option value="all">Todos los espacios</option><option value="centro">Loft del Centro</option><option value="recoleta">Estudio Recoleta</option><option value="palermo">Casa Palermo</option><option value="recoleta-perfect">Recoleta Perfect Location</option><option value="cisterna">Paseo de la Cisterna</option><option value="retiro">Monoambiente Retiro</option></select></span>
           </label>
           <button type="button" class="search-control date-control" id="arrival-button" aria-haspopup="dialog" aria-controls="calendar">
             <i class="fa-regular fa-calendar" aria-hidden="true"></i><span><small>LLEGADA</small><strong id="arrival-label">Elegí una fecha</strong></span>
@@ -79,7 +79,7 @@
     </section>
 
     <section class="spaces-section" id="espacios" aria-labelledby="spaces-heading">
-      <div class="section-intro"><div><p class="eyebrow">ESPACIOS PARA HACERLOS TUYOS</p><h2 id="spaces-heading">Cada viaje, <em>un lugar.</em></h2></div><p>Cuatro formas de instalarte en la ciudad y hacerla tuya.</p></div>
+      <div class="section-intro"><div><p class="eyebrow">ESPACIOS PARA HACERLOS TUYOS</p><h2 id="spaces-heading">Cada viaje, <em>un lugar.</em></h2></div><p>Distintas formas de instalarte en la ciudad y hacerla tuya.</p></div>
       <div class="space-grid">
         <article class="space-card"><div class="space-image"><img src="assets/img/maipu.jpeg" alt="Departamento luminoso con comedor" loading="lazy"><span>Centro</span></div><div class="space-title"><div><small>HASTA 4 HUÉSPEDES</small><h3>Loft del Centro</h3></div><button type="button" class="round-button choose-space" data-apartment="centro" aria-label="Ver fechas del Loft del Centro"><i class="fa-solid fa-arrow-up-right-from-square" aria-hidden="true"></i></button></div><p>Espacio y calma para volver después de recorrer la ciudad.</p></article>
         <article class="space-card"><div class="space-image"><img src="assets/img/riobamba.jpeg" alt="Departamento cálido con sala de estar" loading="lazy"><span>Recoleta</span></div><div class="space-title"><div><small>HASTA 2 HUÉSPEDES</small><h3>Estudio Recoleta</h3></div><button type="button" class="round-button choose-space" data-apartment="recoleta" aria-label="Ver fechas del Estudio Recoleta"><i class="fa-solid fa-arrow-up-right-from-square" aria-hidden="true"></i></button></div><p>Un refugio sereno para descubrir el barrio a pie.</p></article>
@@ -100,7 +100,30 @@
           </div>
           <p>Un espacio luminoso con balcón para disfrutar de Recoleta.</p>
         </article>
+        <article class="space-card">
+          <div class="space-image">
+            <img src="assets/fotos dptos/cisterna/Captura de pantalla 2025-08-26 224624.jpg" alt="Pileta de Paseo de la Cisterna" loading="lazy">
+            <span>Monserrat</span>
+          </div>
+          <div class="space-title">
+            <div><small>BUENOS AIRES</small><h3>Paseo de la Cisterna</h3></div>
+            <button type="button" class="round-button choose-space" data-apartment="cisterna" aria-label="Ver fechas de Paseo de la Cisterna"><i class="fa-solid fa-arrow-up-right-from-square" aria-hidden="true"></i></button>
+          </div>
+          <p>Un espacio luminoso cerca de Plaza de Mayo.</p>
+        </article>
+        <article class="space-card">
+          <div class="space-image">
+            <img src="assets/img/arenales.jpg" alt="Interior del monoambiente en Retiro" loading="lazy">
+            <span>Retiro</span>
+          </div>
+          <div class="space-title">
+            <div><small>BUENOS AIRES</small><h3>Monoambiente Retiro</h3></div>
+            <button type="button" class="round-button choose-space" data-apartment="retiro" aria-label="Ver fechas del Monoambiente Retiro"><i class="fa-solid fa-arrow-up-right-from-square" aria-hidden="true"></i></button>
+          </div>
+          <p>Un ambiente cómodo y moderno cerca de la Avenida 9 de Julio.</p>
+        </article>
       </div>
+      <a class="instagram-link" href="https://www.instagram.com/ggapartments/" target="_blank" rel="noopener noreferrer"><i class="fa-brands fa-instagram" aria-hidden="true"></i> Conocé más espacios en Instagram <i class="fa-solid fa-arrow-up-right-from-square" aria-hidden="true"></i></a>
     </section>
 
     <section class="experience-section" id="experiencia" aria-labelledby="experience-heading">
@@ -111,5 +134,6 @@
 
   <footer class="site-footer"><div class="footer-main"><div><strong>G&G Apartments</strong><p>Buenos Aires, a tu manera.</p></div><a href="#inicio">Volver arriba <i class="fa-solid fa-arrow-up" aria-hidden="true"></i></a></div><div class="footer-credit">Hecho por <a href="https://zigodev.com.ar" target="_blank" rel="noopener noreferrer">zigodev</a></div></footer>
 
+  <a class="whatsapp-float" href="https://wa.me/5491152291994" target="_blank" rel="noopener noreferrer" aria-label="Escribinos por WhatsApp al 11 5229 1994"><i class="fa-brands fa-whatsapp" aria-hidden="true"></i><span><small>ESCRIBINOS</small>11 5229 1994</span></a>
 </body>
 </html>
